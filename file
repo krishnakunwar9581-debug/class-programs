@@ -1,0 +1,32 @@
+#include<stdio.h>
+int main()
+{
+    FILE *file1, *file2;
+    char text[100];
+    file1 = fopen("krishna.txt", "w");
+    if(file1 == NULL)
+    {
+        printf("krishna.txt file not able to open!");
+        return 1;
+    }
+    fputs("hi my name is kkrishna kunwar\n",file1);
+    fputs("helo world ", file1);
+    
+    fclose(file1);
+    file1 = fopen("krishna.txt", "r");
+    file2 = fopen("govinda.txt", "w");
+    if(file1 == NULL || file2 == NULL)
+    {
+        printf("file data copying not posssible !");
+        return 1;
+    }
+    while(fgets(text, sizeof(text), file1) != NULL)
+    {
+        fputs(text, file2);
+    }
+    printf("file copied successfully!");
+    fclose(file1);
+    fclose(file2);
+    return 0;
+
+}
