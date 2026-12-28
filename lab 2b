@@ -1,0 +1,10 @@
+#include<stdio.h>
+int main()
+{
+    float height, weight, bmi;
+    printf("enter the height and weight:");
+    scanf("%f%f", &height, &weight);
+    bmi = weight / (height * height);
+    printf("bmi = %f", bmi);
+    return 0;
+}
