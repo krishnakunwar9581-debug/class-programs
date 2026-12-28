@@ -1,0 +1,17 @@
+#include<stdio.h>
+int main()
+{
+    int  height, width, a, b, rem;
+    printf("enter the height width");
+    scanf("%d%d", &height, &width);
+    a = height;
+    b = width;
+    while(b != 0)
+    {
+        rem = a % b;
+        a = b;
+        b = rem;
+    }
+    printf("largest possible square tile = %d", a);
+    return 0;
+}
