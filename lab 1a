@@ -1,0 +1,12 @@
+//lab 1a
+#include<stdio.h>
+int main()
+{
+    float celcius, frenhits;
+    printf("enter the value of celcius ");
+    scanf("%f", &celcius);
+    frenhits = (celcius * 1.8) + 32;
+    printf("frenhits= %f", frenhits);
+    return 0;
+    
+}
