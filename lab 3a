@@ -1,0 +1,30 @@
+#include<stdio.h>
+int main()
+{
+    float jump1, jump2, jump3, longest;
+    printf("enter the l1, l2, l3");
+    scanf("%f%f%f", &jump1, &jump2, &jump3);
+    if(jump1 > jump2)
+    {
+        if(jump1 > jump3)
+        {
+            longest = jump1;
+            
+        }
+        else{
+            longest = jump3;
+        }
+    }
+    else{
+        if(jump2 > jump3)
+        {
+            longest = jump2;
+            
+        }
+        else{
+            longest = jump3;
+        }
+    }
+    printf("longest = %f", longest);
+    return 0;
+}
